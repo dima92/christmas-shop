@@ -1,0 +1,24 @@
+{
+  "name": "christmas-shop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "vite.config.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dima92/christmas-shop.git"
+  },
+  "private": true,
+  "dependencies": {
+    "vite": "^8.1.3"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
